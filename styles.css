@@ -1,0 +1,288 @@
+html {
+  background: #bdbdbd;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 24px;
+  color: #111;
+  background: #bdbdbd;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+a {
+  color: #003399;
+}
+
+a:visited {
+  color: #663399;
+}
+
+a:hover {
+  color: #cc0000;
+  background: #ffffcc;
+}
+
+.page {
+  width: 820px;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 1px solid #777;
+  background: #f5f5dc;
+  box-shadow: 3px 3px 0 #777;
+}
+
+header {
+  padding: 20px 24px 14px;
+  border-bottom: 1px solid #777;
+  background: #d8d8d8;
+  background-image:
+    linear-gradient(45deg, #cfcfcf 25%, transparent 25%),
+    linear-gradient(-45deg, #cfcfcf 25%, transparent 25%);
+  background-size: 8px 8px;
+}
+
+h1 {
+  margin: 0;
+  color: #222;
+  font-family: "Courier New", monospace;
+  font-size: 32px;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+}
+
+.layout {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.sidebar {
+  width: 190px;
+  padding: 18px 14px;
+  border-right: 1px solid #777;
+  background: #dedecb;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.sidebar ul {
+  margin: 6px 0 18px;
+  padding-left: 18px;
+}
+
+.sidebar li {
+  margin: 4px 0;
+}
+
+.sidebar .plain {
+  list-style: square;
+}
+
+.side-title {
+  border-bottom: 1px solid #777;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-box {
+  margin-top: 24px;
+  padding: 8px;
+  border: 1px dashed #777;
+  background: #f2f2df;
+  line-height: 1.7;
+}
+
+.badges-title {
+  margin-top: 18px;
+}
+
+.gif-badges {
+  margin-top: 8px;
+  line-height: 0;
+}
+
+.gif-badges img {
+  display: block;
+  width: 88px;
+  height: 31px;
+  margin: 5px auto;
+  border: 0;
+  image-rendering: auto;
+}
+
+.online {
+  color: #006600;
+}
+
+.content {
+  padding: 18px 24px 28px;
+  vertical-align: top;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  font-size: 20px;
+}
+
+hr {
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #777;
+}
+
+.intro {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.portrait-cell {
+  width: 140px;
+  padding-right: 16px;
+  text-align: center;
+}
+
+.portrait {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #444;
+  background: #fff;
+  image-rendering: auto;
+}
+
+.portrait-caption {
+  margin-top: 5px;
+  color: #555;
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.terminal {
+  border: 1px solid #222;
+  background: #1a1a1a;
+  color: #d7d7d7;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+}
+
+.terminal-title {
+  padding: 5px 8px;
+  border-bottom: 1px solid #555;
+  background: #c7c7c7;
+  color: #222;
+  font-size: 11px;
+}
+
+.terminal pre {
+  margin: 0;
+  padding: 14px 16px;
+  white-space: pre-wrap;
+}
+
+.projects {
+  margin: 12px 0 0;
+}
+
+.projects dt {
+  margin-top: 10px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+}
+
+.projects dd {
+  margin: 2px 0 0 20px;
+  color: #444;
+  font-size: 14px;
+}
+
+footer {
+  padding: 8px 24px 12px;
+  background: #d8d8d8;
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 11px;
+}
+
+footer p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 700px) {
+  body {
+    margin: 8px;
+  }
+
+  .page {
+    width: auto;
+  }
+
+  header {
+    padding-inline: 14px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .layout,
+  .layout tr,
+  .layout td {
+    display: block;
+  }
+
+  .layout td {
+    width: auto;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #777;
+  }
+
+  .sidebar ul {
+    display: inline;
+  }
+
+  .sidebar li {
+    display: inline;
+  }
+
+  .sidebar li:not(:last-child)::after {
+    content: " | ";
+  }
+
+  .status-box {
+    margin-top: 14px;
+  }
+
+  .content {
+    padding-inline: 14px;
+  }
+
+  .intro,
+  .intro tr,
+  .intro td {
+    display: block;
+  }
+
+  .portrait-cell {
+    width: auto;
+    margin-bottom: 12px;
+  }
+}
